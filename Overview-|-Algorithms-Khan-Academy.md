@@ -40,5 +40,5 @@ Study group meet up will happen every fortnightly at General Assembly tentativel
 
 During the study group meet up,we will
 * solve problems regarding the related topic (we learn the most by solving problems)
-* share what we have learn
+* share what we have learn (extra notes, cheatsheet, tips, etc)
 * guide each other if anyone is lost on the topic
