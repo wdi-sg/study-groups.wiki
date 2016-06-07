@@ -34,6 +34,7 @@ During the study group meet up,we will
 * guide each other if anyone is lost on the topic
 
 Tentative flow of meet up
+
 1. 30 mins recap previous topic
 1. 30 mins open sharing among everyone on topic
 1. 1 - 1.5 hours of solving problems from hackerank
