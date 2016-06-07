@@ -1,27 +1,17 @@
 ### Instructions
 
-> Join our Gitter channel
-
-Join the discussion on [Gitter](https://gitter.im/wdi-sg/discussions).
-
-> Book mark the course link
-
-We'll be following along Khan Academy's [Computer Science (Algorithms)](https://www.khanacademy.org/computing/computer-science/algorithms) course. 
-
-> Create an account on Khan Academy
-
-It is recommended that you either sign up using your Google account or create a new account on [Khan Academy](https://www.khanacademy.org/).
-
-> Download their mobile app
-
-Download their mobile app to watch their videos while on the go. You can download their videos via wifi to avoid using your mobile data. 
+0. Join our Gitter channel -- join the discussion on [Gitter](https://gitter.im/wdi-sg/discussions).
+0. Book mark the course link -- we'll be following along Khan Academy's [Computer Science (Algorithms)](https://www.khanacademy.org/computing/computer-science/algorithms) course. 
+0. Create an account on Khan Academy -- we recommend that you either sign up using your Google account or create a new account on [Khan Academy](https://www.khanacademy.org/).
+0. Download their mobile app -- download their mobile app to watch their videos while on the go. You can download their videos via wifi to avoid using your mobile data. 
+0. Create an account on HackerRank -- we'll be doing some HackerRank exercises that are relevant to our learning.
 
 ### Schedule
 
 This schedule is subject to change, please refer back for the updated schedule. 
 
 | Week # | Topics                    | Date of Meetup   | Venue |
-|------------|-----------------------|------------------|----------|
+|--------|---------------------------|------------------|-------|
 | 1      | Intro to algorithms       | TBA | TBA | 
 | 2      | Binary search             | TBA | TBA | 
 | 3      | Asymptotic notation       | TBA | TBA | 
