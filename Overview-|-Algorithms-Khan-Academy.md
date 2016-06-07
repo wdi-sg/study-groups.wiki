@@ -1,6 +1,6 @@
 ### Instructions
 
-0. Join our Gitter channel -- join the discussion on [Gitter](https://gitter.im/wdi-sg/discussions).
+0. Join our Gitter channel -- join the discussion on [Gitter](https://gitter.im/wdi-sg/study-groups).
 0. Book mark the course link -- we'll be following along Khan Academy's [Computer Science (Algorithms)](https://www.khanacademy.org/computing/computer-science/algorithms) course. 
 0. Create an account on Khan Academy -- we recommend that you either sign up using your Google account or create a new account on [Khan Academy](https://www.khanacademy.org/).
 0. Download their mobile app -- download their mobile app to watch their videos while on the go. You can download their videos via wifi to avoid using your mobile data. 
