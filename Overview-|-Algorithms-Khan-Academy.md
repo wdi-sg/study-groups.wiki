@@ -32,3 +32,8 @@ During the study group meet up,we will
 * solve problems regarding the related topic (we learn the most by solving problems)
 * share what we have learn (extra notes, cheatsheet, tips, etc)
 * guide each other if anyone is lost on the topic
+
+Tentative flow of meet up
+1. 30 mins recap previous topic
+1. 30 mins open sharing among everyone on topic
+1. 1 - 1.5 hours of solving problems from hackerank
