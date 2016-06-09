@@ -26,7 +26,7 @@ This schedule is subject to change, please refer back for the updated schedule.
 
 ### Study Format
 
-Study group meet up will happen every fortnightly at General Assembly tentatively. Take 2 weeks before to go through the upcoming topic on [Khan Academy](https://www.khanacademy.org/computing/computer-science/algorithms), do own self reading and additional research.
+Study group meet up will happen every weekly at General Assembly tentatively. Take 1 weeks before to go through the upcoming topic on [Khan Academy](https://www.khanacademy.org/computing/computer-science/algorithms), do own self reading and additional research.
 
 During the study group meet up, we will
 * solve problems regarding the related topic (we learn the most by solving problems)
