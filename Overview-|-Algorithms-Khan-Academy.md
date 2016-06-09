@@ -12,7 +12,7 @@ This schedule is subject to change, please refer back for the updated schedule.
 
 | Week # | Topics                    | Date of Meetup   | Venue |
 |--------|---------------------------|------------------|-------|
-| 1      | Intro to algorithms       | TBA | TBA | 
+| 1      | Intro to algorithms       | 1st July, Fri | GA, Annex 3 | 
 | 2      | Binary search             | TBA | TBA | 
 | 3      | Asymptotic notation       | TBA | TBA | 
 | 4      | Selection sort            | TBA | TBA | 
