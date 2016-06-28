@@ -1,4 +1,4 @@
 * Algorithms - Khan Academy
   * [Overview](https://github.com/wdi-sg/study-groups/wiki/Overview-%7C-Algorithms-Khan-Academy)
-  * [Intro to algorithms]()
+  * [Intro to algorithms](https://github.com/wdi-sg/study-groups/wiki/Intro-to-algorithms)
   * [Binary Search]()
